@@ -21,7 +21,7 @@ test.to_csv('test.csv')
 ```
 集計自体はできる
 
-## サンプルコード
+## CharNoごとのdataName集計
 ``` python
 import pandas as pd
 import csv
