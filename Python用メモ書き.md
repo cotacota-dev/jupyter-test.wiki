@@ -98,8 +98,8 @@ for row in str_pre3:
     df_i.at['重複を除いた割合',row]=(unique_count/data_unique_sum)
 print(df_i)
 df_i.to_csv('totalling.csv')
-
-------------------------------------------------
+```
+``` html
 <html>
 <body>
 <!--StartFragment-->
