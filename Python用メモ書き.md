@@ -100,8 +100,11 @@ print(df_i)
 df_i.to_csv('totalling.csv')
 ```
 
-## 使えるpandas関数数
-- 統計量や欠損値の確認
+### 統計量や欠損値の確認
+- count:要素の個数
+- unique:ユニークな値の個数
+- top:最頻値
+- freq:最頻値の出現回数
 ``` python
 df.describe()
 ```
