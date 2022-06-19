@@ -99,3 +99,9 @@ for row in str_pre3:
 print(df_i)
 df_i.to_csv('totalling.csv')
 ```
+
+## 使えるpandas関数数
+- 統計量や欠損値の確認
+``` python
+df.describe()
+```
