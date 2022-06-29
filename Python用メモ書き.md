@@ -108,3 +108,8 @@ df_i.to_csv('totalling.csv')
 ``` python
 df.describe()
 ```
+
+# 時刻
+``` python
+df['time'] = df['time'].round('1s')
+```
